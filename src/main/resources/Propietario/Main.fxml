@@ -7,21 +7,29 @@
 
 <StackPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1">
    <children>
-      <Button layoutX="500.0" layoutY="500.0" mnemonicParsing="false" prefHeight="25.0" prefWidth="25.0">
-         <StackPane.margin>
-            <Insets />
-         </StackPane.margin>
-         <graphic>
-            <ImageView fitHeight="100.0" pickOnBounds="true" preserveRatio="true">
-               <image>
-                  <Image url="@../Imagenes/triangulopizza.jpg" />
-               </image>
-            </ImageView>
-         </graphic></Button>
-      <VBox prefHeight="325.0" prefWidth="19.0">
-         <StackPane.margin>
-            <Insets right="500.0" top="75.0" />
-         </StackPane.margin></VBox>
       <BorderPane prefHeight="389.0" prefWidth="591.0" />
+      <VBox prefHeight="200.0" prefWidth="100.0">
+         <children>
+            <Button mnemonicParsing="false" prefHeight="25.0" prefWidth="25.0">
+               <graphic>
+                  <ImageView fitHeight="100.0" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="@../Imagenes/triangulopizza.jpg" />
+                     </image>
+                  </ImageView>
+               </graphic>
+            </Button>
+            <Label text="Inicio">
+               <VBox.margin>
+                  <Insets />
+               </VBox.margin>
+            </Label>
+            <Label text="Pizzas" />
+            <Label text="Clientes" />
+            <Label text="Top clientes" />
+            <Label text="Pedidos" />
+            <Label text="Cerrar sesion" />
+         </children>
+      </VBox>
    </children>
 </StackPane>

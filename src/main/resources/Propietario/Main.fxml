@@ -5,31 +5,30 @@
 <?import javafx.scene.image.*?>
 <?import javafx.scene.layout.*?>
 
-<StackPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1">
-   <children>
-      <BorderPane prefHeight="389.0" prefWidth="591.0" />
-      <VBox prefHeight="200.0" prefWidth="100.0">
+<BorderPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1">
+   <left>
+      <VBox prefHeight="398.0" prefWidth="133.0" spacing="20.0" BorderPane.alignment="CENTER">
          <children>
-            <Button mnemonicParsing="false" prefHeight="25.0" prefWidth="25.0">
-               <graphic>
-                  <ImageView fitHeight="100.0" pickOnBounds="true" preserveRatio="true">
-                     <image>
-                        <Image url="@../Imagenes/triangulopizza.jpg" />
-                     </image>
-                  </ImageView>
-               </graphic>
-            </Button>
-            <Label text="Inicio">
-               <VBox.margin>
-                  <Insets />
-               </VBox.margin>
-            </Label>
-            <Label text="Pizzas" />
-            <Label text="Clientes" />
-            <Label text="Top clientes" />
-            <Label text="Pedidos" />
-            <Label text="Cerrar sesion" />
+            <ImageView fitHeight="55.0" fitWidth="85.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../Imagenes/triangulopizza.jpg" />
+               </image>
+            </ImageView>
+            <Button mnemonicParsing="false" text="Inicio" />
+            <Button mnemonicParsing="false" text="Pizzas" />
+            <Button mnemonicParsing="false" text="Clientes" />
+            <Button mnemonicParsing="false" text="Top Clientes" />
+            <Button mnemonicParsing="false" text="Pedidos" />
+            <Button mnemonicParsing="false" text="Cerrar Sesión" />
          </children>
-      </VBox>
-   </children>
-</StackPane>
+         <padding>
+            <Insets left="25.0" />
+         </padding>
+         <BorderPane.margin>
+            <Insets />
+         </BorderPane.margin></VBox>
+   </left>
+   <center>
+      <StackPane prefHeight="150.0" prefWidth="200.0" BorderPane.alignment="CENTER" />
+   </center>
+</BorderPane>

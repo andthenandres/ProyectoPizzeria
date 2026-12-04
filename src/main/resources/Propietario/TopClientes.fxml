@@ -1,14 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-<?import java.lang.*?>
-<?import java.util.*?>
-<?import javafx.scene.*?>
 <?import javafx.scene.control.*?>
 <?import javafx.scene.layout.*?>
 
-<AnchorPane xmlns="http://javafx.com/javafx"
-            xmlns:fx="http://javafx.com/fxml"
-            fx:controller="CONTROLLER_NAME"
-            prefHeight="400.0" prefWidth="600.0">
-
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="CONTROLLER_NAME">
+   <children>
+      <Label layoutX="89.0" layoutY="61.0" text="Clientes que más compran" />
+      <TableView layoutX="51.0" layoutY="113.0" prefHeight="200.0" prefWidth="491.0">
+        <columns>
+          <TableColumn prefWidth="267.99997329711914" text="Cliente" />
+          <TableColumn prefWidth="224.00006103515625" text="Nº de pedidos" />
+        </columns>
+      </TableView>
+   </children>
 </AnchorPane>
